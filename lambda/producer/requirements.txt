@@ -1,0 +1,2 @@
+# No external dependencies are packaged for this Lambda.
+# The AWS Lambda Python runtime provides boto3.
